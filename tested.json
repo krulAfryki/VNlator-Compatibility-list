@@ -510,6 +510,16 @@
    "note": "64-bit Steam release with the FEX Performance preset",
    "build": "",
    "date": "2026-12-03"
+  },
+  {
+   "title": "9 nine Episode 1",
+   "aliases": [],
+   "vndb": "",
+   "status": "works",
+   "movies": "works",
+   "note": "",
+   "build": "local",
+   "date": "2026-12-24"
   }
  ]
 }
