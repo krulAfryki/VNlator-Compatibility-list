@@ -2,12 +2,19 @@
 
 Which Windows visual novels work in [VNlator](https://github.com/krulAfryki/VNlator-Ludashi). Data only, no app code.
 
-> **Status:** the app does not read this repository yet. Up to build 86 it uses the branch `compat-data` of the main
-> repository, which this list was copied from on 2026-12-24.
+## Who reads, who writes
+Every copy of the app newer than build 86 reads `tested.json` and `reports/` from branch `main`, without a login and at
+most once an hour, and shows the result on each game in the library. (Older builds use the branch `compat-data` of the
+main repository.)
+
+Only the owner writes. On the owner's phone the app holds a fine-grained GitHub token for this repository alone
+(permission "Contents: Read and write"). Marking a game, the results of a test run and the list editor each make one
+commit that changes `tested.json`. Marks and test results on other phones stay on those phones; to suggest a
+correction, open an issue.
 
 ## Files
 - `tested.json`: the list. One entry per game.
-- `reports/`: results of single test runs, one `.json` file each.
+- `reports/`: optional results of single test runs, added by hand by the owner.
 - `check.py`: checks the format. Runs by itself on every push and pull request; by hand: `python3 check.py`.
 
 ## An entry
