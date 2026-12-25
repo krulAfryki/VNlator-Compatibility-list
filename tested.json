@@ -530,6 +530,16 @@
    "note": "motorola motorola edge 40 pro",
    "build": "local",
    "date": "2026-12-25"
+  },
+  {
+   "title": "dacapo",
+   "aliases": [],
+   "vndb": "v264",
+   "status": "works",
+   "movies": "works",
+   "note": "motorola motorola edge 40 pro",
+   "build": "local",
+   "date": "2026-12-25"
   }
  ]
 }
