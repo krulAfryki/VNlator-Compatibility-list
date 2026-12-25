@@ -540,6 +540,16 @@
    "note": "motorola motorola edge 40 pro",
    "build": "local",
    "date": "2026-12-25"
+  },
+  {
+   "title": "Evangile",
+   "aliases": [],
+   "vndb": "",
+   "status": "works",
+   "movies": "works",
+   "note": "motorola motorola edge 40 pro",
+   "build": "local",
+   "date": "2026-12-25"
   }
  ]
 }
