@@ -630,6 +630,16 @@
    "note": "skipped by the user - motorola motorola edge 40 pro",
    "build": "local",
    "date": "2026-12-26"
+  },
+  {
+   "title": "Aiyoku no Eustia",
+   "aliases": [],
+   "vndb": "v3770",
+   "status": "works",
+   "movies": "unknown",
+   "note": "motorola motorola edge 40 pro",
+   "build": "local",
+   "date": "2026-12-26"
   }
  ]
 }
