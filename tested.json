@@ -620,6 +620,16 @@
    "note": "motorola motorola edge 40 pro",
    "build": "local",
    "date": "2026-12-26"
+  },
+  {
+   "title": "Ambition",
+   "aliases": [],
+   "vndb": "v2125",
+   "status": "works",
+   "movies": "works",
+   "note": "skipped by the user - motorola motorola edge 40 pro",
+   "build": "local",
+   "date": "2026-12-26"
   }
  ]
 }
