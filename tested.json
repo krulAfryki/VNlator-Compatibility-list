@@ -580,6 +580,16 @@
    "note": "motorola motorola edge 40 pro",
    "build": "local",
    "date": "2026-12-26"
+  },
+  {
+   "title": "hanachirasu",
+   "aliases": [],
+   "vndb": "v430",
+   "status": "works",
+   "movies": "works",
+   "note": "motorola motorola edge 40 pro",
+   "build": "local",
+   "date": "2026-12-26"
   }
  ]
 }
