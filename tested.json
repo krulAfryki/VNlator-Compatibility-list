@@ -640,6 +640,16 @@
    "note": "motorola motorola edge 40 pro",
    "build": "local",
    "date": "2026-12-26"
+  },
+  {
+   "title": "RiddleJoker",
+   "aliases": [],
+   "vndb": "",
+   "status": "works",
+   "movies": "works",
+   "note": "samsung SM-S931B",
+   "build": "local",
+   "date": "2026-12-27"
   }
  ]
 }
