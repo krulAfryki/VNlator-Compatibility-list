@@ -650,6 +650,16 @@
    "note": "samsung SM-S931B",
    "build": "local",
    "date": "2026-12-27"
+  },
+  {
+   "title": "SHUFFLE!",
+   "aliases": [],
+   "vndb": "v28",
+   "status": "works",
+   "movies": "works",
+   "note": "needs the font fix",
+   "build": "local",
+   "date": "2026-12-28"
   }
  ]
 }
